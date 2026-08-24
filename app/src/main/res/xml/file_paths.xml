@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider share paths: only the CSV backups written to cache/backup
+     by the M4 export are shareable. Nothing else in the cache dir is exposed. -->
+<paths>
+    <cache-path name="backup" path="backup/" />
+</paths>

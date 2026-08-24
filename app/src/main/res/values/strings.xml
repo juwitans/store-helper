@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Toko Saya</string>
+
+    <!-- Screen 1 — Home -->
+    <string name="home_my_products">📦 Produk Saya</string>
+    <string name="home_add_product">➕ Tambah Produk</string>
+    <string name="home_scan_barcode">📷 Pindai Barcode</string>
+    <string name="home_product_count">%1$d produk di toko Anda</string>
+
+    <!-- Screen 2 — Product List -->
+    <string name="list_title">Produk Saya</string>
+    <string name="list_search_hint">Ketik nama produk…</string>
+    <string name="list_clear">✕ Kosongkan</string>
+    <string name="list_stock_line">%1$s · Stok %2$d</string>
+    <string name="list_low_stock">⚠ Tinggal %1$d</string>
+    <string name="list_empty_title">Belum ada produk.</string>
+    <string name="list_empty_hint">Ketuk ➕ Tambah Produk untuk menambah produk pertama.</string>
+    <string name="list_no_match">Tidak ada produk yang cocok dengan "%1$s".</string>
+    <string name="list_no_match_hint">Periksa ejaannya atau tambahkan sebagai produk baru.</string>
+    <string name="list_backup">💾 Cadangkan</string>
+
+    <!-- Screen 3 — Add / Edit Product -->
+    <string name="form_title_add">Tambah Produk</string>
+    <string name="form_title_edit">Ubah Produk</string>
+    <string name="form_scan_to_fill">📷 Pindai barcode untuk mengisi</string>
+    <string name="form_name_label">Nama produk</string>
+    <string name="form_name_hint">mis. Indomie Goreng</string>
+    <string name="form_barcode_label">Barcode (tidak wajib)</string>
+    <string name="form_barcode_remove">✕ Hapus</string>
+    <string name="form_price_label">Harga</string>
+    <string name="form_price_hint">mis. 5000</string>
+    <string name="form_quantity_label">Jumlah stok</string>
+    <string name="form_category_label">Kategori (tidak wajib)</string>
+    <string name="form_category_new">➕ Kategori baru…</string>
+    <string name="form_notes_label">Catatan (tidak wajib)</string>
+    <string name="form_save">💾 Simpan Produk</string>
+    <string name="form_error_name_required">Mohon isi nama produk.</string>
+    <string name="form_error_barcode_duplicate">Barcode ini sudah dipakai produk lain.</string>
+    <string name="form_saved">Produk tersimpan ✓</string>
+    <string name="form_discard_title">Keluar tanpa menyimpan?</string>
+    <string name="form_discard_keep">Lanjut mengisi</string>
+    <string name="form_discard_leave">Keluar</string>
+
+    <!-- Screen 4 — Product Details -->
+    <string name="detail_price">Harga</string>
+    <string name="detail_stock">Stok</string>
+    <string name="detail_low_stock">⚠ Tinggal sedikit</string>
+    <string name="detail_barcode">Barcode</string>
+    <string name="detail_no_barcode">Tidak ada barcode</string>
+    <string name="detail_category">Kategori</string>
+    <string name="detail_notes">Catatan</string>
+    <string name="detail_edit">✏️ Ubah Produk</string>
+    <string name="detail_delete">🗑 Hapus Produk</string>
+
+    <!-- Screen 5 — Barcode Scanner -->
+    <string name="scanner_title">Pindai Barcode</string>
+    <string name="scanner_instruction">Arahkan kamera ke barcode.</string>
+    <string name="scanner_torch">🔦 Lampu nyala/mati</string>
+    <string name="scanner_type_instead">⌨️ Ketik barcode saja</string>
+    <string name="scanner_permission_rationale">Aplikasi memerlukan kamera untuk memindai barcode.</string>
+    <string name="scanner_permission_allow">Izinkan</string>
+    <string name="scanner_permission_not_now">Nanti saja</string>
+    <string name="scanner_open_settings">Buka pengaturan aplikasi</string>
+    <string name="scanner_barcode_added">Barcode ditambahkan ✓</string>
+
+    <!-- Screen 6 — Product Not Found -->
+    <string name="notfound_message">Barcode ini belum ada di toko Anda.</string>
+    <string name="notfound_add_now">➕ Tambahkan sekarang</string>
+    <string name="notfound_scan_again">🔍 Pindai lagi</string>
+
+    <!-- Delete confirmation dialog -->
+    <string name="delete_title">Hapus produk ini?</string>
+    <string name="delete_message">Anda akan menghapus "%1$s". Ini tidak bisa dibatalkan.</string>
+    <string name="delete_cancel">Batal</string>
+    <string name="delete_confirm">🗑 Ya, hapus</string>
+    <string name="delete_done">Produk dihapus</string>
+
+    <!-- Backup / Export -->
+    <string name="backup_share_action">Simpan cadangan</string>
+    <string name="backup_empty">Belum ada produk untuk dicadangkan.</string>
+    <string name="backup_error">Cadangan gagal dibuat. Coba lagi.</string>
+</resources>
